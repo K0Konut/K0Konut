@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" role="img" aria-labelledby="t d">
+<title id="t">Kokonut, étudiant ingénieur en génie logiciel</title>
+<desc id="d">Un pipeline : besoin, conception, code, tests et mise en ligne sont validés. La dernière étape, stage full-stack, est en attente.</desc>
+<style>
+text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",sans-serif;fill:#c0caf5}
+.nom{font-size:68px;font-weight:700;letter-spacing:-2px}
+.role{font-size:23px;fill:#a9b1d6}
+.job{font-size:17px;text-anchor:middle}
+.lien{stroke:#9ece6a;stroke-width:4}
+.ok,.lien{animation:entre .45s ease-out both}
+.attente{transform-box:fill-box;transform-origin:center;animation:tourne 6s linear infinite}
+@keyframes entre{from{opacity:0}}
+@keyframes tourne{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.ok,.lien,.attente{animation:none}}
+</style>
+<rect width="840" height="300" rx="14" fill="#1a1b26"/>
+<text class="nom" x="52" y="98">Kokonut</text>
+<text class="role" x="56" y="138">Étudiant ingénieur en génie logiciel à l'ESIEA Paris</text>
+<g class="ok" style="animation-delay:0.2s"><circle cx="80" cy="222" r="20" fill="#9ece6a"/><path d="M71 222l6 7 12-13" fill="none" stroke="#1a1b26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text class="job" x="80" y="270">Besoin</text>
+<g class="ok" style="animation-delay:0.5s"><circle cx="212" cy="222" r="20" fill="#9ece6a"/><path d="M203 222l6 7 12-13" fill="none" stroke="#1a1b26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path class="lien" style="animation-delay:0.35s" d="M108 222H184"/>
+<text class="job" x="212" y="270">Conception</text>
+<g class="ok" style="animation-delay:0.8s"><circle cx="344" cy="222" r="20" fill="#9ece6a"/><path d="M335 222l6 7 12-13" fill="none" stroke="#1a1b26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path class="lien" style="animation-delay:0.65s" d="M240 222H316"/>
+<text class="job" x="344" y="270">Code</text>
+<g class="ok" style="animation-delay:1.1s"><circle cx="476" cy="222" r="20" fill="#9ece6a"/><path d="M467 222l6 7 12-13" fill="none" stroke="#1a1b26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path class="lien" style="animation-delay:0.95s" d="M372 222H448"/>
+<text class="job" x="476" y="270">Tests</text>
+<g class="ok" style="animation-delay:1.4s"><circle cx="608" cy="222" r="20" fill="#9ece6a"/><path d="M599 222l6 7 12-13" fill="none" stroke="#1a1b26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path class="lien" style="animation-delay:1.25s" d="M504 222H580"/>
+<text class="job" x="608" y="270">En ligne</text>
+<circle class="attente" cx="740" cy="222" r="18" fill="none" stroke="#e0af68" stroke-width="4" stroke-dasharray="11.31 7.54"/>
+<path d="M636 222H712" stroke="#565f89" stroke-width="4" stroke-dasharray="8 8"/>
+<text class="job" x="740" y="270" style="fill:#e0af68">Stage full-stack</text>
+</svg>
