@@ -1,35 +1,29 @@
-<!-- En-tête animé -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:bb9af7&height=200&section=header&text=Kokonut&fontSize=70&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=%C3%89tudiant%20en%20g%C3%A9nie%20logiciel&descAlignY=55&descSize=20" alt="Kokonut" />
+  <img src="assets/en-tete.svg" width="100%" alt="Kokonut, étudiant ingénieur en génie logiciel à l'ESIEA Paris. Un pipeline : besoin, conception, code, tests et mise en ligne sont validés, l'étape « stage full-stack » est en attente." />
 </p>
 
-<!-- Texte qui s'écrit tout seul -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Salut,+moi+c%27est+Kokonut;%C3%89tudiant+en+g%C3%A9nie+logiciel+%40+ESIEA;Passionn%C3%A9+de+DevOps+et+de+CI%2FCD;En+recherche+de+stage+DevOps" alt="Texte animé" />
+Salut, moi c'est Kokonut. Je construis des applications web de bout en bout : je pars du besoin, je conçois l'interface, j'écris le code et les tests, puis je mets en ligne avec Docker et GitHub Actions.
+
+**Je cherche un stage de fin d'études en développement full-stack.** Mon CV et mon contact sont sur **[costamask.dev](https://www.costamask.dev/fr)**.
+
+## Projets
+
+- **[Dashility](https://github.com/K0Konut/Headless_CMS)** : un CMS auto-hébergé qui réunit le contenu et l'audience de plusieurs sites dans un seul dashboard. <br><sub>TypeScript, NestJS, PostgreSQL, Vue</sub>
+- **[KokoDesign](https://github.com/K0Konut/Design-system)** : mon design system, sous forme de catalogue de composants Vue avec démo et code à copier. <br><sub>Vue, TypeScript, GSAP</sub>
+- **[Portfolio](https://github.com/K0Konut/Portfolio)** : mon site perso, documenté du PRD au code. <br><sub>Vue, TypeScript, Docker</sub>
+- **[Haven](https://github.com/K0Konut/Haven)** : une application de navigation à vélo avec détection de chute. <br><sub>React, Capacitor, Mapbox</sub>
+- **[aidoku-Sources](https://github.com/K0Konut/aidoku-Sources)** : des sources de lecture en français pour l'application Aidoku. <br><sub>Rust, WebAssembly</sub>
+
+## Stack
+
+<p>
+  <img src="assets/stack-langages.svg" alt="TypeScript, JavaScript, Vue, NestJS, Rust, Python, Java, HTML, CSS" />
+</p>
+<p>
+  <img src="assets/stack-outils.svg" alt="Docker, GitHub Actions, PostgreSQL, Vite, Vitest, Node.js, Linux, Git, VS Code" />
 </p>
 
-## 👋 À propos
-
-- 🎓 Étudiant en génie informatique, spécialité génie logiciel, à l'**ESIEA Paris**
-- 🔭 À la recherche d'un **stage DevOps**
-- 🌱 En ce moment : Docker, CI/CD et Rust
-- 📍 France
-
-## 🛠️ Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,java,ts,js,vue,html,css&perline=8" alt="Langages" />
-  <br /><br />
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github,githubactions,vscode&perline=8" alt="Outils" />
-</p>
-
-## 🚀 Projets
-
-- **[Portfolio](https://github.com/K0Konut/Portfolio)** : mon site perso en Vue.js
-- **[aidoku-Sources](https://github.com/K0Konut/aidoku-Sources)** : sources de lecture pour Aidoku, en Rust
-<!-- Ajoute ici tes autres projets (Haven, BotDiscord...) -->
-
-## 📊 Stats
+## Activité
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/K0Konut/K0Konut/stats/0-profile-details.svg" alt="Détails du profil" />
@@ -45,8 +39,6 @@
   <img height="170" src="https://raw.githubusercontent.com/K0Konut/K0Konut/stats/4-productive-time.svg" alt="Heures de commit" />
 </p>
 
-## 🐍 Le serpent
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/K0Konut/K0Konut/output/github-snake-dark.svg" />
@@ -55,7 +47,6 @@
   </picture>
 </p>
 
-<!-- Pied de page animé -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:bb9af7&height=120&section=footer" alt="" />
-</p>
+## Licence
+
+[MIT](LICENSE). Icônes de la stack : [skill-icons](https://github.com/tandpfun/skill-icons), également sous licence MIT.
